@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main(){
+	//increment
+	int num=7;
+	cout<<num<<endl;
+	cout<<num++<<endl;
+	cout<<++num<<endl;
+	cout<<--num<<endl;
+	cout<<num--<<endl;
+	cout<<num;
+	return 0;
+	
+	
+}
